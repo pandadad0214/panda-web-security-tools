@@ -27,6 +27,7 @@ dependencies = [
 ]
 
 [project.urls]
+"Website" = "https://pandafederation.com/mcp.html"
 Homepage = "https://github.com/pandadad0214/panda-web-security-tools"
 Source = "https://github.com/pandadad0214/panda-web-security-tools"
 "Umbrella index" = "https://github.com/pandadad0214/panda-federation-tools"
