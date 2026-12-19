@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.pandadad0214/panda-web-security-tools -->
 
-Give Claude, Cursor or any MCP client 7 site, email and agent-safety tools: SPF/DKIM/DMARC audits, AI search and SEO checks, page change monitoring, hidden prompt-injection scans, bulk domain expiry, broken links and RSS/Atom feed monitoring. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result (the hidden AI instructions scanner is free). Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (40 tools in four focused servers).
+Give Claude, Cursor or any MCP client 9 site, email and agent-safety tools: SPF/DKIM/DMARC audits, AI search and SEO checks, page change monitoring, hidden prompt-injection scans, domain availability and expiry, broken links and redirect maps, and RSS/Atom, Hacker News and Google News monitoring. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result (the hidden AI instructions scanner is free). Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (42 tools in four focused servers).
 
 [![PyPI](https://img.shields.io/pypi/v/panda-web-security-tools)](https://pypi.org/project/panda-web-security-tools/)
 [![Latest Release](https://img.shields.io/github/v/release/pandadad0214/panda-web-security-tools?label=latest%20release)](https://github.com/pandadad0214/panda-web-security-tools/releases/latest)
@@ -42,12 +42,12 @@ uvx panda-web-security-tools
 
 | Field | Value |
 | --- | --- |
-| Purpose | Focused MCP server with 7 site, email and agent-safety tools: SPF/DKIM/DMARC audits, AI search and SEO checks, page change monitoring, hidden prompt-injection scans, bulk domain expiry, broken links and RSS/Atom feed monitoring. |
-| Use when | A task needs a read-only audit of public DNS, web pages, links or feeds: email spoofing risk, AI/SEO readiness, page changes, hidden AI instructions, domain expiry, dead links or new RSS/Atom items. |
+| Purpose | Focused MCP server with 9 site, email and agent-safety tools: SPF/DKIM/DMARC audits, AI search and SEO checks, page change monitoring, hidden prompt-injection scans, domain availability and expiry, broken links and redirect maps, and RSS/Atom, Hacker News and Google News monitoring. |
+| Use when | A task needs a read-only audit of public DNS, web pages, links or feeds: email spoofing risk, AI/SEO readiness, page changes, hidden AI instructions, domain availability or expiry, dead links or redirect maps, or new RSS/Atom, Hacker News or Google News mentions. |
 | Do not use when | You need penetration testing or logged-in scans (not offered), or the task is research (`panda-research-tools`), funding (`panda-public-funding-tools`) or leads (`panda-leads-tools`). |
 | Install | `uvx panda-web-security-tools` (stdio, Python 3.11+) |
 | Auth | `APIFY_TOKEN` env var; runs bill to that Apify account. |
-| Tools | 7, listed under [Tools](#tools-7) |
+| Tools | 9, listed under [Tools](#tools-9) |
 | Outputs | JSON rows plus a one-line `summary` / `agentSummary`; Excel/CSV files on the Apify run. |
 | Side effects and cost | Starts Apify runs; pay per result; empty runs are not charged per result; `run_max_charge_usd` caps each call. Read-only toward third-party sites. |
 
@@ -79,7 +79,7 @@ gemini extensions install https://github.com/pandadad0214/panda-web-security-too
 
 The extension prompts for `APIFY_TOKEN` on install and launches the server with `uvx panda-web-security-tools`. Gallery listing is automatic once this public repo carries the `gemini-cli-extension` topic and a root `gemini-extension.json` (crawled daily).
 
-## Tools (7)
+## Tools (9)
 
 - `email_domain_security_checker`
 - `ai_search_seo_audit`
@@ -88,6 +88,8 @@ The extension prompts for `APIFY_TOKEN` on install and launches the server with 
 - `bulk_domain_whois_expiry`
 - `broken_link_checker`
 - `rss_feed_monitor`
+- `hacker_news_mention_monitor`
+- `google_news_monitor`
 
 Each tool runs one Apify Actor on your account. Empty runs are not charged per result; every call is capped by `run_max_charge_usd`. Full schemas and prices: [umbrella README](https://github.com/pandadad0214/panda-federation-tools#domain-tool-lists).
 
