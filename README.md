@@ -4,6 +4,8 @@
 
 Give Claude, Cursor or any MCP client 9 site, email and agent-safety tools: SPF/DKIM/DMARC audits, AI search and SEO checks, page change monitoring, hidden prompt-injection scans, domain availability and expiry, broken links and redirect maps, and RSS/Atom, Hacker News and Google News monitoring. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result (the hidden AI instructions scanner is free). Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (42 tools in four focused servers).
 
+> **What it is not:** not a managed SOC, firewall, or hosted SaaS — this is a free, MIT-licensed local Python MCP server (`uvx panda-web-security-tools`) for domain/email/AI-safety checks. **Pricing:** free to install; domain/SEO Apify Actors bill per event on your Apify account ([live list rates](https://pandafederation.com/pricing.html)), and Hidden AI Instructions Scanner is $0 free. **Product page:** [pandafederation.com/mcp.html](https://pandafederation.com/mcp.html).
+
 [![PyPI](https://img.shields.io/pypi/v/panda-web-security-tools)](https://pypi.org/project/panda-web-security-tools/)
 [![Latest Release](https://img.shields.io/github/v/release/pandadad0214/panda-web-security-tools?label=latest%20release)](https://github.com/pandadad0214/panda-web-security-tools/releases/latest)
 [![Umbrella](https://img.shields.io/badge/index-panda--federation--tools-blue)](https://github.com/pandadad0214/panda-federation-tools)
