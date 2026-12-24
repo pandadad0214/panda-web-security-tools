@@ -351,7 +351,7 @@ wheels = [
 
 [[package]]
 name = "panda-federation-tools"
-version = "1.9.1"
+version = "1.9.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -359,14 +359,14 @@ dependencies = [
     { name = "jsonschema" },
     { name = "mcp" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/77/a7/da6dc9f449e98cd93c84d1625557b0059e039901c6d91dba49c5563770d8/panda_federation_tools-1.9.1.tar.gz", hash = "sha256:2289425e742a46b37309347044695740866736ef14e50df32cf1eb7a7d103f5f", size = 131665, upload-time = "2026-12-17T18:48:40.653Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/41/16/55d1c72b0ee769bfcfc71268f82e82ef447661fe3339574eb57e603c69f4/panda_federation_tools-1.9.2.tar.gz", hash = "sha256:982c63b60fa4ff67e80611d5a9d1d88605865eae207afd8f61e4bd7785b5a065", size = 144678, upload-time = "2026-12-24T08:37:53.987Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c7/ae/f347745386ad412b5eb1fcd95a27a0190b4be8da6556e1edc0c105e8f5a8/panda_federation_tools-1.9.1-py3-none-any.whl", hash = "sha256:adb2e82c3fa953cf40117d4b73a3c7a736b4dfb43ed4c1fec71bebd4d8d6b024", size = 90192, upload-time = "2026-12-17T18:48:39.327Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/99/31e5daded1f7b31c9f508b6099768dfb09a31470774ea028390e53ff1f43/panda_federation_tools-1.9.2-py3-none-any.whl", hash = "sha256:4dd4598b3ec3d66f98175e313cde3f1aea5488431422aaa14bd988defab5716e", size = 99319, upload-time = "2026-12-24T08:37:52.508Z" },
 ]
 
 [[package]]
 name = "panda-web-security-tools"
-version = "0.2.1"
+version = "0.2.2"
 source = { editable = "." }
 dependencies = [
     { name = "panda-federation-tools" },
@@ -378,7 +378,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "panda-federation-tools", specifier = ">=1.8.0,<2" }]
+requires-dist = [{ name = "panda-federation-tools", specifier = ">=1.9.2,<2" }]
 
 [package.metadata.requires-dev]
 dev = [{ name = "ruff", specifier = "==0.17.3" }]
