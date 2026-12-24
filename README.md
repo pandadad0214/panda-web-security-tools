@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.pandadad0214/panda-web-security-tools -->
 
-Give Claude, Cursor or any MCP client 9 site, email and agent-safety tools: SPF/DKIM/DMARC audits, AI search and SEO checks, page change monitoring, hidden prompt-injection scans, domain availability and expiry, broken links and redirect maps, and RSS/Atom, Hacker News and Google News monitoring. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result (the hidden AI instructions scanner is free). Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (42 tools in four focused servers).
+Give Claude, Cursor or any MCP client 10 site, email, agent-safety and monitoring tools: SPF/DKIM/DMARC audits, AI search and SEO checks, page change monitoring, hidden prompt-injection scans, domain availability and expiry, broken links and redirect maps, and RSS/Atom, Hacker News and Google News monitoring. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result (the hidden AI instructions scanner is free). Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (48 tools in four focused servers).
 
 > **What it is not:** not a managed SOC, firewall, or hosted SaaS — this is a free, MIT-licensed local Python MCP server (`uvx panda-web-security-tools`) for domain/email/AI-safety checks. **Pricing:** free to install; domain/SEO Apify Actors bill per event on your Apify account ([live list rates](https://pandafederation.com/pricing.html)), and Hidden AI Instructions Scanner is $0 free. **Product page:** [pandafederation.com/mcp.html](https://pandafederation.com/mcp.html).
 
@@ -49,7 +49,7 @@ uvx panda-web-security-tools
 | Do not use when | You need penetration testing or logged-in scans (not offered), or the task is research (`panda-research-tools`), funding (`panda-public-funding-tools`) or leads (`panda-leads-tools`). |
 | Install | `uvx panda-web-security-tools` (stdio, Python 3.11+) |
 | Auth | `APIFY_TOKEN` env var; runs bill to that Apify account. |
-| Tools | 9, listed under [Tools](#tools-9) |
+| Tools | 10, listed under [Tools](#tools-10) |
 | Outputs | JSON rows plus a one-line `summary` / `agentSummary`; Excel/CSV files on the Apify run. |
 | Side effects and cost | Starts Apify runs; pay per result; empty runs are not charged per result; `run_max_charge_usd` caps each call. Read-only toward third-party sites. |
 
@@ -81,7 +81,7 @@ gemini extensions install https://github.com/pandadad0214/panda-web-security-too
 
 The extension prompts for `APIFY_TOKEN` on install and launches the server with `uvx panda-web-security-tools`. Gallery listing is automatic once this public repo carries the `gemini-cli-extension` topic and a root `gemini-extension.json` (crawled daily).
 
-## Tools (9)
+## Tools (10)
 
 - `email_domain_security_checker`
 - `ai_search_seo_audit`
@@ -92,6 +92,7 @@ The extension prompts for `APIFY_TOKEN` on install and launches the server with 
 - `rss_feed_monitor`
 - `hacker_news_mention_monitor`
 - `google_news_monitor`
+- `only_new_digest_alerts`: delta tracker for scheduled datasets that emits only new rows, writes DIGEST.md and alerts Slack/Discord/JSON webhooks
 
 Each tool runs one Apify Actor on your account. Empty runs are not charged per result; every call is capped by `run_max_charge_usd`. Full schemas and prices: [umbrella README](https://github.com/pandadad0214/panda-federation-tools#domain-tool-lists).
 

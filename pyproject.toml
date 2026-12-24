@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "panda-web-security-tools"
-version = "0.2.1"
-description = "Panda Web Security Tools: site, email and agent safety: SPF/DKIM/DMARC audits, AI/SEO readiness, website change monitoring, hidden AI instructions scanner, bulk domain WHOIS/expiry, broken links, RSS feed monitor."
+version = "0.2.2"
+description = "Panda Web Security Tools (10 tools): SPF/DKIM/DMARC, AI/SEO audit, page-change, RSS, Hacker News and Google News monitors, hidden AI instructions scanner, domain WHOIS/expiry, broken links and only-new delta digest alerts."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -23,7 +23,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "panda-federation-tools>=1.8.0,<2",
+  "panda-federation-tools>=1.9.2,<2",
 ]
 
 [project.urls]
