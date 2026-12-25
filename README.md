@@ -44,7 +44,7 @@ uvx panda-web-security-tools
 
 | Field | Value |
 | --- | --- |
-| Purpose | Focused MCP server with 9 site, email and agent-safety tools: SPF/DKIM/DMARC audits, AI search and SEO checks, page change monitoring, hidden prompt-injection scans, domain availability and expiry, broken links and redirect maps, and RSS/Atom, Hacker News and Google News monitoring. |
+| Purpose | Focused MCP server with 10 site, email and agent-safety tools: SPF/DKIM/DMARC audits, AI search and SEO checks, page change monitoring, hidden prompt-injection scans, domain availability and expiry, broken links and redirect maps, and RSS/Atom, Hacker News and Google News monitoring. |
 | Use when | A task needs a read-only audit of public DNS, web pages, links or feeds: email spoofing risk, AI/SEO readiness, page changes, hidden AI instructions, domain availability or expiry, dead links or redirect maps, or new RSS/Atom, Hacker News or Google News mentions. |
 | Do not use when | You need penetration testing or logged-in scans (not offered), or the task is research (`panda-research-tools`), funding (`panda-public-funding-tools`) or leads (`panda-leads-tools`). |
 | Install | `uvx panda-web-security-tools` (stdio, Python 3.11+) |
