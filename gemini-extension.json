@@ -1,6 +1,6 @@
 {
   "name": "panda-web-security-tools",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Site/email/agent safety & monitors MCP tools: SPF/DKIM/DMARC, SEO, change/RSS/HN/Google News, hidden-AI, WHOIS, broken links, delta digests (10 tools).",
   "contextFileName": "GEMINI.md",
   "settings": [

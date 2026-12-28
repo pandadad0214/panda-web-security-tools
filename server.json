@@ -3,19 +3,19 @@
   "name": "io.github.pandadad0214/panda-web-security-tools",
   "title": "Panda Web Security Tools",
   "description": "Site/email/agent safety & monitors: SPF/DKIM, SEO, change/RSS/HN/news, delta digests, WHOIS (10).",
-  "websiteUrl": "https://pandafederation.com/mcp.html",
+  "websiteUrl": "https://pandafederation.com/mcp/panda-web-security-tools/",
   "repository": {
     "url": "https://github.com/pandadad0214/panda-web-security-tools",
     "source": "github",
     "id": "1447663806"
   },
-  "version": "0.2.2",
+  "version": "0.2.3",
   "packages": [
     {
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "panda-web-security-tools",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"

@@ -1,3 +1,3 @@
 """Panda Web Security Tools: focused MCP server for the web-security domain."""
 
-__version__ = "0.2.2"
+__version__ = "0.2.3"
