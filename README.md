@@ -1,5 +1,7 @@
 # Panda Web Security Tools
 
+[![pandadad0214/panda-web-security-tools MCP server](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools/badges/score.svg)](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools)
+
 <!-- mcp-name: io.github.pandadad0214/panda-web-security-tools -->
 
 Give Claude, Cursor or any MCP client 10 site, email, agent-safety and monitoring tools: SPF/DKIM/DMARC audits, AI search and SEO checks, page change monitoring, hidden prompt-injection scans, domain availability and expiry, broken links and redirect maps, and RSS/Atom, Hacker News and Google News monitoring. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result (the hidden AI instructions scanner is free). Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (48 tools in four focused servers).
