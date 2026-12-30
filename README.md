@@ -55,6 +55,12 @@ uvx panda-web-security-tools
 | Outputs | JSON rows plus a one-line `summary` / `agentSummary`; Excel/CSV files on the Apify run. |
 | Side effects and cost | Starts Apify runs; pay per result; empty runs are not charged per result; `run_max_charge_usd` caps each call. Read-only toward third-party sites. |
 
+## Start-of-year checklist workflow
+
+For a new-year website health check, run `bulk_domain_whois_expiry` to find domains nearing expiration, `email_domain_security_checker` for SPF, DKIM and DMARC, `broken_link_checker` for dead links, and `ai_search_seo_audit` for crawler and metadata issues. If a check is incomplete, report it as incomplete rather than clean.
+
+Start with one to three items and set `run_max_charge_usd` on each call.
+
 ## Other ways to install
 
 From the umbrella package (same tools):
