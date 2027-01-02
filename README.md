@@ -61,6 +61,12 @@ For a new-year website health check, run `bulk_domain_whois_expiry` to find doma
 
 Start with one to three items and set `run_max_charge_usd` on each call.
 
+## Recurring check workflow
+
+After moving or redesigning a site, run `broken_link_checker` with its Wayback lookup to find dead links and earlier captures of missing pages, then start `website_change_monitor` on the most important new pages. Collect regulator and industry updates with `rss_feed_monitor` and `google_news_monitor`, then send the combined rows to `only_new_digest_alerts` to keep a short weekly digest. Keep the same state key between scheduled digest runs.
+
+Start with one to three items and set `run_max_charge_usd` on each call.
+
 ## Other ways to install
 
 From the umbrella package (same tools):
